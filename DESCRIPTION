@@ -3,10 +3,10 @@ Type: Package
 Title: Download PanTHERIA and WWF WildFinder databases
 Version: 0.0.0.9000
 Authors@R: c(
-    person(given   = "Jane",
-           family  = "Doe",
+    person(given   = "Julie",
+           family  = "Barreau",
            role    = c("aut", "cre", "cph"),
-           email   = "jane.doe@mail.me",
+           email   = "barreau.julie85@gmail.com",
            comment = c(ORCID = "0000-0000-0000-0000")))
 Description: This project aims to download PanTHERIA and WWF WildFinder 
     databases. It is structured as a research compendium to be reproducible.
