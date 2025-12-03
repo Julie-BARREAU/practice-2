@@ -1,0 +1,21 @@
+name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
+raw_sp_eco|stem|c7d58069feb56f25|452a46a344bbf787|2c530c1562a7fbd1|-840634202|C:/Users/jbarreau/Documents/Formation_science_reproductible/practice-2/data/wildfinder/wildfinder-ecoregions_species.csv|t20425.6382972291s|s5201081b|5201081|file|local|vector|||0.09||
+raw_eco_list|stem|a0824fbe3a1155b2|ad2cd67f9554c83b|2c530c1562a7fbd1|512947414|C:/Users/jbarreau/Documents/Formation_science_reproductible/practice-2/data/wildfinder/wildfinder-ecoregions_list.csv|t20425.6382778711s|s77589b|77589|file|local|vector|||0||
+raw_sp_list|stem|394b5d4fce453b43|addbd34de6651517|2c530c1562a7fbd1|1959675748|C:/Users/jbarreau/Documents/Formation_science_reproductible/practice-2/data/wildfinder/wildfinder-mammals_list.csv|t20425.6383049861s|s525725b|525725|file|local|vector|||0||
+sp_eco|stem|c3db141ca5ff9706|accf6236be218329|8c320273e1c85a78|640910818||t20425.6578104323s|s732183b|732183|rds|local|vector|||0.83||
+eco_list|stem|326a995b8a290ebf|89959064a387c936|ba900a18eb47de4b|-1480636591||t20425.6578115871s|s11995b|11995|rds|local|vector|||0.06||
+sp_list|stem|4d06ee89d2aa9e05|151b0fceaf69cb81|69c5dd84d3291271|517809835||t20425.6578129949s|s117706b|117706|rds|local|vector|||0.05||
+sp_list_choose|stem|ac6a34de7e0ed1fe|e46fa10236ca2f1e|47dff8d2e6dfecea|-1663828963||t20425.6601279122s|s452b|452|rds|local|vector|||0.19|Use of .data in tidyselect expressions was deprecated in tidyselect 1.2.0. ℹ Please use `'species_id'` instead of `.data$species_id`. Use of .data in tidyselect expressions was deprecated in tidyselect 1.2.0. ℹ Please use `'sci_name'` instead of `.data$sci_name`. Use of .data in tidyselect expressions was deprecated in tidyselect 1.2.0. ℹ Please use `'family'` instead of `.data$family`|
+sp_eco_list|stem|33b766d410a74cc9|c5dc7538b6229514|0ea6891a2bfc9793|-1764654473||t20425.6601309923s|s4156b|4156|rds|local|vector|||0.09|Use of .data in tidyselect expressions was deprecated in tidyselect 1.2.0. ℹ Please use `'ecoregion'` instead of `.data$ecoregion`|
+counts_data|stem|498f49f09ed8afb6|6a3720c1109ad9a8|0602f4b640ff864f|157517943||t20425.6601319585s|s269b|269|rds|local|vector|||0.01||
+read_sp_eco|function|8bdb89302cefd385
+dl_wildfinder_data|function|a461c6fe19520266
+add_ecoregions|function|6ff710e5b3c605f0
+dl_pantheria_data|function|935990e0552e09d0
+read_eco_list|function|ad79a2cc65b8a1b4
+read_sp_list|function|ffe6cbcff711e81d
+plot_counts|function|dbec40e330e96d3c
+count_ecoregions|function|82640c55bed4c38a
+select_species|function|2c64d704bf7a5a47
+make_hist|function|0c3fa9ffa3c72971
+plot_count|stem|057621ddea0dbd74|ef9cd905d5e4e615|7e8fcf1c6685e893|-767963216||t20425.6680259103s|s231465b|231465|rds|local|vector|||0.16||

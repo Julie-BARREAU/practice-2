@@ -11,10 +11,6 @@
 # Date: 2024/12/02
 
 
-## Download PanTHERIA database ----
-
-dl_pantheria_data()
-
 
 ## Download WWF WildFinder database ----
 

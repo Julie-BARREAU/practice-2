@@ -28,10 +28,13 @@ devtools::install_deps(upgrade = "never")
 
 ## Download raw data ----
 
-source(here::here("analyses", "download-data.R"))
+# source(here::here("analyses", "download-data.R"))
+dl_wildfinder_data()
 
 
 ## Make report ----
 
-quarto::quarto_render(input          = here::here("index.qmd"), 
-                      execute_params = list(mammals_family = "Canidae"))
+targets::tar_make()
+
+# quarto::quarto_render(input          = here::here("index.qmd"), 
+#                       execute_params = list(mammals_family = "Canidae"))
